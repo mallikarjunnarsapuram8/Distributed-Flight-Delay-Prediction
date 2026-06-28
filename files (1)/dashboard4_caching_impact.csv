@@ -1,0 +1,7 @@
+Stage,Task,Time_Sec,Cached
+No Cache - Run 1,Data Load,18.4,No
+No Cache - Run 1,Feature Engineering,34.2,No
+No Cache - Run 1,Model Training,156.2,No
+With Cache - Run 2,Data Load,2.1,Yes
+With Cache - Run 2,Feature Engineering,5.3,Yes
+With Cache - Run 2,Model Training,89.7,Yes

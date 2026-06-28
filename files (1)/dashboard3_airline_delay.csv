@@ -1,0 +1,16 @@
+Reporting_Airline,Total_Flights,Delayed_Flights,Avg_DepDelay,Avg_TaxiOut,Avg_Distance,Delay_Rate_Pct,Airline_Name
+9E,16266,3771,16.93,21.94,452.7,23.18,Endeavor Air
+AA,76098,22292,22.59,19.53,994.4,29.29,American Airlines
+AS,14656,3995,15.66,19.78,1345.6,27.26,Alaska Airlines
+B6,19246,5565,19.07,19.97,1178.6,28.92,JetBlue Airways
+DL,73906,13930,11.76,18.85,963.0,18.85,Delta Air Lines
+F9,14068,3814,18.76,19.7,934.2,27.11,Frontier Airlines
+G4,8403,1869,15.41,16.81,928.5,22.24,Allegiant Air
+HA,6480,1738,9.96,13.37,854.5,26.82,Hawaiian Airlines
+MQ,19818,5473,15.13,19.99,535.6,27.62,Envoy Air
+NK,20112,5274,15.0,16.9,988.1,26.22,Spirit Airlines
+OH,15582,3924,18.57,23.23,424.5,25.18,PSA Airlines
+OO,54430,13082,19.78,21.86,461.4,24.03,SkyWest Airlines
+UA,54141,11659,15.83,20.41,1121.5,21.53,United Airlines
+WN,111823,26310,12.11,14.52,735.9,23.53,Southwest Airlines
+YX,21853,3714,6.24,21.85,506.2,17.0,Republic Airways

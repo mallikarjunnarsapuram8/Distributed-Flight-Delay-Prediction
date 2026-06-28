@@ -1,0 +1,6 @@
+Executor_Count,Partitions,Training_Time_Sec,Memory_GB,CPU_Cores,Throughput_Records_Per_Sec,Cost_USD
+1,2,612,4,2,894.0,0.82
+2,4,342,8,4,1600.0,0.91
+4,8,189,16,8,2896.0,1.02
+8,16,112,32,16,4886.0,1.24
+16,32,78,64,32,7016.0,1.89

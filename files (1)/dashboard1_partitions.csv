@@ -1,0 +1,9 @@
+Partition_ID,Records_Per_Partition,Executor,Processing_Time_Sec,Memory_Used_MB
+1,68408,executor-1,15.47,231.2
+2,68408,executor-2,14.89,231.7
+3,68408,executor-3,15.51,236.4
+4,68408,executor-4,17.4,232.1
+5,68408,executor-1,13.43,278.9
+6,68408,executor-2,15.69,249.8
+7,68408,executor-3,13.24,238.3
+8,68408,executor-4,16.66,209.1

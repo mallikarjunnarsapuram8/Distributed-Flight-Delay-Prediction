@@ -1,0 +1,8 @@
+Feature,Total_Records,Missing_Count,Missing_Pct,Valid_Count,Valid_Pct,Data_Type
+ArrDel15,547271,21901,4.0,525370,96.0,float64
+DepDelay,547271,19858,3.63,527413,96.37,float64
+TaxiOut,547271,20257,3.7,527014,96.3,float64
+AirTime,547271,21901,4.0,525370,96.0,float64
+Distance,547271,0,0.0,547271,100.0,float64
+CRSDepTime,547271,0,0.0,547271,100.0,int64
+DepartureDelayGroups,547271,19858,3.63,527413,96.37,float64

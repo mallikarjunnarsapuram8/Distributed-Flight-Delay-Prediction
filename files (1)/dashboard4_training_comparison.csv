@@ -1,0 +1,5 @@
+Model,Training_Time_Sec,AUC,Memory_MB,Num_Params
+Logistic Regression,42.3,0.8102,210,2
+Decision Tree,28.7,0.8398,340,3
+Random Forest,89.4,0.8912,890,4
+GBT Classifier,156.2,0.9134,1240,4

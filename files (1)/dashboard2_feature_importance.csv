@@ -1,0 +1,12 @@
+Feature,Importance_Score,Rank,Feature_Type
+DepDelay,0.3812,1,Numeric
+DepartureDelayGroups,0.1943,2,Numeric
+TaxiOut,0.1127,3,Numeric
+CRSDepTime,0.0934,4,Numeric
+Distance,0.0821,5,Numeric
+AirTime,0.0712,6,Numeric
+DayOfWeek,0.0481,7,Categorical
+Reporting_Airline,0.0389,8,Categorical
+Origin,0.0312,9,Categorical
+Dest,0.0289,10,Categorical
+Month,0.018,11,Categorical

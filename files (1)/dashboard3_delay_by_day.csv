@@ -1,0 +1,8 @@
+DayOfWeek,Total_Flights,Delayed_Flights,Avg_DepDelay,Day_Name,Delay_Rate_Pct
+1,86738,21578,18.55,Monday,24.88
+2,81113,22875,20.64,Tuesday,28.2
+3,83510,15946,11.13,Wednesday,19.09
+4,72056,13563,10.04,Thursday,18.82
+5,70782,19039,17.5,Friday,26.9
+6,61529,15287,14.8,Saturday,24.85
+7,71154,18122,16.13,Sunday,25.47
